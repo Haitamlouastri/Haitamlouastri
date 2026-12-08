@@ -1,0 +1,59 @@
+<div align="center">
+
+### Tech Stack
+
+<p>
+  <img
+    src="https://skillicons.dev/icons?i=angular,ts,js,react,nextjs,flutter,nodejs,python,django,laravel,postgres,mysql,docker,git,tailwind,figma,linux&theme=dark&perline=9"
+    alt="Tech Stack"
+  />
+</p>
+
+<br />
+
+### Connect
+
+<p>
+  <a href="#" target="_blank" rel="noreferrer" aria-label="Gmail">
+    <img src="https://api.iconify.design/simple-icons/gmail.svg?color=%23e6edf3" width="28" height="28" alt="Gmail" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="#" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+    <img src="https://api.iconify.design/mdi/linkedin.svg?color=%23e6edf3" width="28" height="28" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="#" target="_blank" rel="noreferrer" aria-label="YouTube">
+    <img src="https://api.iconify.design/simple-icons/youtube.svg?color=%23e6edf3" width="28" height="28" alt="YouTube" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="#" target="_blank" rel="noreferrer" aria-label="Instagram">
+    <img src="https://api.iconify.design/simple-icons/instagram.svg?color=%23e6edf3" width="28" height="28" alt="Instagram" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="#" target="_blank" rel="noreferrer" aria-label="X">
+    <img src="https://api.iconify.design/simple-icons/x.svg?color=%23e6edf3" width="28" height="28" alt="X" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="#" target="_blank" rel="noreferrer" aria-label="Discord">
+    <img src="https://api.iconify.design/simple-icons/discord.svg?color=%23e6edf3" width="28" height="28" alt="Discord" />
+  </a>
+</p>
+
+<br />
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/Haitamlouastri/Haitamlouastri/output/github-contribution-grid-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/Haitamlouastri/Haitamlouastri/output/github-contribution-grid-snake.svg"
+  />
+  <img
+    alt="GitHub contribution grid snake animation"
+    src="https://raw.githubusercontent.com/Haitamlouastri/Haitamlouastri/output/github-contribution-grid-snake-dark.svg"
+  />
+</picture>
+
+</div>
